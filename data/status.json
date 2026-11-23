@@ -1,197 +1,149 @@
 {
   "leis": {
     "cf": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-19T16:27:38.694Z",
-      "artigos": 424,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 424
     },
     "cc": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 2083,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 2083
     },
     "cpc": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 1082,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 1082
     },
     "lindb": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 30,
-      "erro": "fetch failed",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 30
     },
     "cdc": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-19T16:27:38.694Z",
-      "artigos": 130,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 130
     },
     "inquilinato": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 101,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 101
     },
     "bemfamilia": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 8,
-      "erro": "fetch failed",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 8
     },
     "jec": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 106,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 106
     },
     "jef": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 28,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 28
     },
     "idoso": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 179,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 179
     },
     "pcd": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 130,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 130
     },
     "clt": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-12T19:02:02.040Z",
-      "artigos": 1847,
-      "erro": "fetch failed",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 1847
     },
     "fgts": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 96,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 96
     },
     "domesticos": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 48,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 48
     },
     "temporario": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 39,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 39
     },
     "dsr": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 30,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 30
     },
     "decimoterceiro": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 4,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 4
     },
     "segurodesemprego": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 69,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 69
     },
     "processotrabalho": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 21,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 21
     },
     "beneficios": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 290,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 290
     },
     "custeio": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
-      "alteradoEm": "2026-10-12T19:02:02.040Z",
-      "artigos": 180,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
+      "alteradoEm": "2026-11-23T21:21:02.844Z",
+      "artigos": 180
     },
     "rps": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 689,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 689
     },
     "loas": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 71,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 71
     },
     "ec103": {
-      "ok": false,
-      "verificadoEm": "2026-10-26T16:06:44.070Z",
+      "ok": true,
+      "verificadoEm": "2026-11-23T21:21:02.844Z",
       "alteradoEm": "2026-10-03T16:28:30.436Z",
-      "artigos": 36,
-      "erro": "conteúdo inesperado (532 blocos, 0 artigos)",
-      "tentativaEm": "2026-11-16T19:35:09.859Z"
+      "artigos": 36
     }
   },
-  "geradoEm": "2026-11-16T19:35:09.859Z"
+  "geradoEm": "2026-11-23T21:21:02.844Z"
 }
